@@ -304,7 +304,8 @@ const UnderConstruction = () => {
                 <h4 className="font-semibold mb-4">Contact Info</h4>
                 <div className="space-y-2 text-slate-400">
                   <p>info@nodelynx.com</p>
-                  <p>+1 (555) 123-4567</p>
+                  <p>+92 325 786 1221
++92 41 855 4144</p>
                   <p>#17, Lower Ground Floor, Haram City Plaza, Faisalabad</p>
                 </div>
               </div>
@@ -322,7 +323,6 @@ const UnderConstruction = () => {
         </div>
       </footer>
     </div>);
-
 };
 
 export default UnderConstruction;
