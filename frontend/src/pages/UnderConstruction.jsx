@@ -18,12 +18,12 @@ const UnderConstruction = () => {
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
+    setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+
     if (!formData.name || !formData.email || !formData.message) {
       toast({
         title: "Missing Information",
@@ -34,7 +34,7 @@ const UnderConstruction = () => {
     }
 
     setIsSubmitting(true);
-    
+
     try {
       await submitContactForm(formData);
       toast({
@@ -211,8 +211,8 @@ const UnderConstruction = () => {
                     onChange={handleInputChange}
                     placeholder="Your name"
                     className="w-full"
-                    required
-                  />
+                    required />
+
                 </div>
                 
                 <div>
@@ -227,8 +227,8 @@ const UnderConstruction = () => {
                     onChange={handleInputChange}
                     placeholder="your@email.com"
                     className="w-full"
-                    required
-                  />
+                    required />
+
                 </div>
                 
                 <div>
@@ -242,8 +242,8 @@ const UnderConstruction = () => {
                     value={formData.phone}
                     onChange={handleInputChange}
                     placeholder="+1 (555) 123-4567"
-                    className="w-full"
-                  />
+                    className="w-full" />
+
                 </div>
                 
                 <div>
@@ -258,26 +258,26 @@ const UnderConstruction = () => {
                     placeholder="Tell us what you're looking for..."
                     rows={5}
                     className="w-full resize-none"
-                    required
-                  />
+                    required />
+
                 </div>
                 
                 <Button
                   type="submit"
                   className="w-full bg-slate-900 hover:bg-slate-800 text-white transition-colors"
-                  disabled={isSubmitting}
-                >
-                  {isSubmitting ? (
-                    <span className="flex items-center gap-2">
+                  disabled={isSubmitting}>
+
+                  {isSubmitting ?
+                  <span className="flex items-center gap-2">
                       <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
                       Sending...
-                    </span>
-                  ) : (
-                    <span className="flex items-center gap-2">
+                    </span> :
+
+                  <span className="flex items-center gap-2">
                       <Send className="w-4 h-4" />
                       Send Message
                     </span>
-                  )}
+                  }
                 </Button>
               </div>
             </form>
@@ -305,7 +305,7 @@ const UnderConstruction = () => {
                 <div className="space-y-2 text-slate-400">
                   <p>info@nodelynx.com</p>
                   <p>+1 (555) 123-4567</p>
-                  <p>123 Tech Street, Digital Plaza</p>
+                  <p>#17, Lower Ground Floor, Haram City Plaza, Faisalabad</p>
                 </div>
               </div>
               
@@ -321,8 +321,8 @@ const UnderConstruction = () => {
           </div>
         </div>
       </footer>
-    </div>
-  );
+    </div>);
+
 };
 
 export default UnderConstruction;
