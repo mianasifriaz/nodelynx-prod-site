@@ -139,7 +139,7 @@ const UnderConstruction = () => {
                     </div>
                     <div>
                       <p className="font-medium text-slate-900">Address</p>
-                      <p className="text-slate-600">123 Tech Street, Digital Plaza<br />Silicon Valley, CA 94025</p>
+                      <p className="text-slate-600">#17, Lower Ground Floor, Haram City Plaza, Faisalabad</p>
                     </div>
                   </div>
                   
@@ -149,7 +149,7 @@ const UnderConstruction = () => {
                     </div>
                     <div>
                       <p className="font-medium text-slate-900">Phone</p>
-                      <p className="text-slate-600">+1 (555) 123-4567</p>
+                      <p className="text-slate-600">+92 325 786 1221<br />+92 41 855 4144</p>
                     </div>
                   </div>
                   
